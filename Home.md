@@ -19,4 +19,4 @@ Gerber File: https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master
 The end product (Gateway directly powered 230v):
 ![](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/WWSV9465.JPG)
 ![](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/POJU7265.JPG)
-Nice to have Gateway direc
+
