@@ -10,7 +10,7 @@ OTA & Wifi Manager has been implemented by https://github.com/Pedroalbuquerque/E
 
 I also have my own development of a hardware gateway with the Enocean Shield for the Raspberry. 
 
-
+![EnoShield PinOut](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/EnoShield%20PinOut.jpg)
 ![PCB Bottom](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/bottom.png)
 ![PCB Top](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/untitled.png)
 Gerber File: https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/gateway_2019-03-13.zip
