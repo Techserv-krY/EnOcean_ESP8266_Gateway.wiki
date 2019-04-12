@@ -24,3 +24,5 @@ The end product (Gateway directly powered 230v):
 ![](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/WWSV9465.JPG)
 ![](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/POJU7265.JPG)
 
+if you like my work feel free to donate on
+[PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=P27FFMVH9QGM2&currency_code=CHF&source=url)
