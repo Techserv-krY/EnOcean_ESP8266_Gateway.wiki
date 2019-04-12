@@ -10,7 +10,8 @@ Also from the idea with a Raspberry was insufficient for my purpose. Why should 
 A gateway and immediately a e.g. node red,fhem or ipsymcon server on one device. With a house it gets stupider if you have to install several raspberry just to convert the telegrams to wifi (yes the repeater function of enocean IS NOT the solution).
 
 You can use the Enocean Telegram anywhere. Establish a TCP connection on port 9999 - and for the diagnostic port 9998.
-
+The only thing my Gateway checks out, is it an enocean telegram with the start preffix 0x55 and is the CRC correct. 
+If true send the whole telegram or if false reject it.
 I use it with Node-Red. A description and how I work with the single EEPs in Node-Red will be available later on.
 
 OTA & Wifi Manager has been implemented from https://github.com/Pedroalbuquerque/ESPBASE . Thanks to them! With it you can easily configure the wifi connection to your router and don't have to hardcode it. OTA is also possible - which can be easily installed via the wifi in case of updates.
