@@ -4,7 +4,7 @@ First off all you have to Download
 3. Search for official platformio-ide package
 ![](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/Pictures/platformio-ide-atom-pkg-installer.e4d67a6d.png)
 4. Install PlatformIO IDE.
-5. Download [GatewayWithOTAnWifiManager](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/tree/master/Gateway/GatewayWithOTAnWifiManager)
+5. Download [GatewayEno2Wifi_OTA_wifimgr.zip](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/Gateway/GatewayWithOTAnWifiManager/)
 6. Open Project -> Folder of GatewayWithOTAnWifiManager
 7. Build Project
 8. Upload Project
