@@ -24,7 +24,7 @@ I also have my own development of a hardware gateway with the Enocean Shield for
 ![ESP-01 PinOut](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/Pictures/ESP8266-PINOUT.png)
 ![PCB Bottom](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/Pictures/bottom.png)
 ![PCB Top](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/Pictures/untitled.png)
-Gerber File: https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/Pictures/gateway_2019-03-13.zip
+Gerber File: https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/PCB_GerberFile/gateway_2019-03-13.zip
 
 The end product (Gateway directly powered 230v):
 ![](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/Pictures/WWSV9465.JPG)
