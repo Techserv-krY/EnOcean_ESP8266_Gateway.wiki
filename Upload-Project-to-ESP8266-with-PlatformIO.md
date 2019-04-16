@@ -11,17 +11,9 @@ First off all you have to Download
 ![](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/Pictures/ide-atom-process-project.png)
 
 After the first Upload, to use OTA open platformio.ini and change 
-1. [platformio]
-env_default=myota
-src_dir=./
+1. env_default=myota
 
 2. [env:myota]
-platform=espressif8266
-board=esp01_1m
-framework=arduino
-lib_ignore = ESP32WebServer
-lib_deps = ${common.lib_deps}
-upload_protocol = espota
 upload_port = **172.20.10.5**
 ; each flag in a new line
 upload_flags =
