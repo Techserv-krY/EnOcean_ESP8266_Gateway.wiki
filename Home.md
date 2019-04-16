@@ -20,15 +20,15 @@ OTA & Wifi Manager has been implemented from https://github.com/Pedroalbuquerque
 
 I also have my own development of a hardware gateway with the Enocean Shield for the Raspberry. 
 
-![EnoShield PinOut](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/EnoShield%20PinOut.jpg)
-![ESP-01 PinOut](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/ESP8266-PINOUT.png)
-![PCB Bottom](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/bottom.png)
-![PCB Top](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/untitled.png)
-Gerber File: https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/gateway_2019-03-13.zip
+![EnoShield PinOut](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/Pictures/EnoShield%20PinOut.jpg)
+![ESP-01 PinOut](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/Pictures/ESP8266-PINOUT.png)
+![PCB Bottom](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/Pictures/bottom.png)
+![PCB Top](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/Pictures/untitled.png)
+Gerber File: https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/Pictures/gateway_2019-03-13.zip
 
 The end product (Gateway directly powered 230v):
-![](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/WWSV9465.JPG)
-![](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/POJU7265.JPG)
+![](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/Pictures/WWSV9465.JPG)
+![](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/Pictures/POJU7265.JPG)
 
 if you like my work feel free to donate on
 [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=P27FFMVH9QGM2&currency_code=CHF&source=url)
