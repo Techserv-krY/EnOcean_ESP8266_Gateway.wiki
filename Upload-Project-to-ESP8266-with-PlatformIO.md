@@ -15,6 +15,4 @@ After the first Upload, to use OTA open platformio.ini and change
 
 2. [env:myota]
 upload_port = **172.20.10.5**
-; each flag in a new line
-upload_flags =
---auth=**yourpassword**   <---- the password you have configured on the WebDashboard for OTA
+upload_flags =--auth=**yourpassword**   <---- the password you have configured on the WebDashboard for OTA
