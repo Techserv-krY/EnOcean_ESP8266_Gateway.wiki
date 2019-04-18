@@ -3,6 +3,7 @@ First of all, I'm not a trained Coder. Everything I present here I have taught m
 How does the whole thing look like in Node-RED
 ![Node-RED](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/Pictures/node-RED.PNG)
 
+A short example of the first function block after tcp.
 1. Connect to your ESP8266 gateway via TCP
 2. We take the protocol out of each other.
 For illustration we take a fake protocol
@@ -84,3 +85,7 @@ return msg;
 ```
 ![](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/Pictures/output1.jpg)
 ![](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/Pictures/output2.jpg)
+
+![](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/Pictures/EnO_protocol.jpg)
+
+Download [EnOceanSerialProtocol3.pdf](https://www.enocean.com/fileadmin/redaktion/pdf/tec_docs/EnOceanSerialProtocol3.pdf)
