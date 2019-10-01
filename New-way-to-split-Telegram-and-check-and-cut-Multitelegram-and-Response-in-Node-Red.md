@@ -11,7 +11,7 @@ delete msg.payload;
 ID = msg.ID; // SHIELD ID 
 
 ret_ok = buf.indexOf(Buffer.from([85,0,1,0,2,101,0,0])); //RESPONSE message RET_OK - we dont need and use it
-ret_wrong = buf.indexOf(Buffer.from([85,0,1,0,2,101,3,9])); // RESPONSE message RET_WRONG_PARAM - has to cut out because of multiple Gateways
+ret_wrong = buf.indexOf(Buffer.from([85,0,1,0,2,101,3,9])); // RESPONSE message RET_WRONG_PARAM[0x55,0x00,0x01,0x00,0x02,0x65,0x03,0x09] - has to cut out because of multiple Gateways
 
 if (ret_ok < 0 && ret_wrong < 0){
     crc_check(); // jump to function crc_check ()
