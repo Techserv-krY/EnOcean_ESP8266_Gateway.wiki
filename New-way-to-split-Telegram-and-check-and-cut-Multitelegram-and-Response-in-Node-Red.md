@@ -1,6 +1,6 @@
 sometimes if you have more than one Gateway you have to check for response telegram an cut them out.
 also i had some problemes in node-red tcp and multiple telegram in one.
- 
+
 ![](https://github.com/Techserv-krY/EnOcean_ESP8266_Gateway/blob/master/Pictures/nodered.png)
 
 ```
@@ -12,7 +12,7 @@ function extractMessages(data, currentIndex, messages) {
     }
 
     // Suche den Start der Nachricht
-    const messageStart = data.findIndex((byte, index) => byte === 85 && index >= currentIndex);
+    const messageStart = data.findIndex((byte, index) => byte === 0x55 && index >= currentIndex);
     // Wenn keine Nachricht gefunden wurde, gib die Nachrichten zurück
     if (messageStart === -1) {
         return messages;
@@ -150,3 +150,27 @@ messages.forEach(message => {
 return;
 
 ```
+EnOcean Telegram Parser und Datenbankaktualisierung mit Node-RED
+
+In diesem Code-Beispiel wird erklärt, wie EnOcean-Telegramme mit Node-RED empfangen, analysiert und die relevanten Daten in einer Datenbank gespeichert werden können. Der Code besteht aus mehreren Funktionen, die zum Extrahieren von Nachrichten, Berechnen von CRC-Prüfsummen, Parsen von Telegrammen und Aktualisieren der Datenbank verwendet werden.
+
+    extractMessages(data, currentIndex, messages)
+    Diese Funktion extrahiert Nachrichten aus den Rohdaten, die vom EnOcean-Gerät empfangen wurden. Die Funktion verwendet Rekursion, um den Start und das Ende jeder Nachricht in den Rohdaten zu identifizieren und die Nachrichten als Array von Byte-Arrays zurückzugeben.
+
+    crc8(data)
+    Diese Funktion berechnet die CRC-8-Prüfsumme für die übergebenen Daten. Sie wird verwendet, um die Integrität von EnOcean-Telegrammen zu überprüfen.
+
+    parseEnOceanTelegram(telegram)
+    Diese Funktion parst ein EnOcean-Telegramm und extrahiert die relevanten Teile, wie z.B. die Datenlänge, die optionale Länge, den Pakettyp, die CRC-8-Prüfsummen für den Header und die Daten. Sie gibt ein Objekt zurück, das alle extrahierten Informationen enthält, sowie Booleans, die angeben, ob die CRC-8-Prüfsummen für den Header und die Daten korrekt sind.
+
+    send_out(parsedTelegram, _msgid)
+    Diese Funktion verarbeitet das geparste EnOcean-Telegramm und aktualisiert die Datenbank. Sie überprüft, ob es sich bei dem Telegramm um ein neues Shield oder ein neues Gerät handelt, und fügt sie bei Bedarf in die Datenbank ein. Danach wird eine SQL-Anfrage ausgeführt, um die relevanten Informationen aus der Datenbank abzurufen und in der Node-RED-Message zu speichern.
+
+Der Hauptteil des Codes führt die folgenden Schritte aus:
+
+    Empfangen der Rohdaten (in msg.payload) vom EnOcean-Gerät.
+    Extrahieren der Nachrichten aus den Rohdaten mit der Funktion extractMessages.
+    Verarbeiten jeder Nachricht einzeln:
+    a. Parsen des EnOcean-Telegramms mit der Funktion parseEnOceanTelegram.
+    b. Überprüfen der CRC-8-Prüfsummen. Wenn sie nicht korrekt sind, wird ein Fehler ausgegeben.
+    c. Wenn die Prüfsummen korrekt sind, wird die Funktion send_out aufgerufen, um die Datenbank zu aktualisieren und die relevanten Informationen in der Node-RED-Message zu speichern.
